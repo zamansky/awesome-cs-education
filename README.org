@@ -34,6 +34,7 @@ To contribute, follow this [[https://github.com/zamansky/awesome-cs-education/bl
   - [[#intro-including-apcs-p][Intro (including APCS-P)]]
   - [[#intermediate-include-apcs-a-or-first-year-college][Intermediate (include APCS-A or first year college)]]
   - [[#advanced][Advanced]]
+- [[#career-development-and-assessment][Career Development and Assessment]]
 - [[#other-cs-ed-related-awesome-sites][Other CS Ed related awesome sites]]
 - [[#license][License]]
 #+END_QUOTE* Awesome CS Education
@@ -159,6 +160,9 @@ visit)
 ** Intermediate (include APCS-A or first year college)
 ** Advanced
 - [[http://nand2tetris.org/][Nand2Tetris]] - Nand2Tetris is textbook/course in computer architecture from logic gates up through virtual machines and compilers
+
+* Career Development and Assessment
+- [[https://www.annuairequaliopi.fr/test-orientation/][Test RIASEC Orientation]] - Free RIASEC career assessment for students to discover professional orientations aligned with their interests and abilities
 
 * Other CS Ed related awesome sites
 - [[https://github.com/sindresorhus/awesome][Awesome]] - a list of awesome lists
