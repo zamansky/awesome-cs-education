@@ -163,6 +163,7 @@ visit)
 * Other CS Ed related awesome sites
 - [[https://github.com/sindresorhus/awesome][Awesome]] - a list of awesome lists
 - [[https://github.com/Macmod/awesome-cs][Awesome CS]] - many Awesome CS topic and language links
+- [LearnX](https://learnx.pro) - AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 * License
 
